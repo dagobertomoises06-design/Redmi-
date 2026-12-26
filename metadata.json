@@ -1,0 +1,8 @@
+{
+  "name": "Remix Retro Garage Tuner Pro",
+  "description": "Upgrade classic cars with advanced tuning, realistic graphics, immersive new game modes, and deep visual customisation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
